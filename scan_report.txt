@@ -1,0 +1,18 @@
+==============================================================================
+                      NETWORK SECURITY & VULNERABILITY REPORT                 
+Target: http://scanme.nmap.org/
+Date: Wed Aug 12 15:39:40 EDT 2026
+==============================================================================
+
+--- Open Ports & Service Analysis ---
+Service: OpenSSH 7.6p1
+
+Querying NVD for vulnerabilities in: OpenSSH 7.6p1...
+  [+] No vulnerabilities found in NVD for this keyword search.
+Service: Apache httpd 2.4.49
+
+Querying NVD for vulnerabilities in: Apache httpd 2.4.49...
+  [+] No vulnerabilities found in NVD for this keyword search.
+
+==============================================================================
+Scan completed successfully.
